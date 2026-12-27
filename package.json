@@ -1,0 +1,12 @@
+{
+  "name": "meet-powers-ext",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup-assets.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "latest"
+  }
+}
